@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jobbox · Ciclo de carrera</title>
+<meta name="claude:search" content="Página de presentación de la oferta de jobbox y Empleagilidad: IA aplicada a la empleabilidad en todo el ciclo de carrera, con tres momentos (entrar, crecer y transitar). Un diagrama circular interactivo muestra cada momento, sus componentes y su estado, y un selector adapta la vista a universidades, fundaciones, empresas o gremios. Fondo azul noche con el logo de Empleagilidad y acentos turquesa, naranja y azul; funciona como sitio comercial o one-pager interactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111d45;--line:#26346b;--ink:#eef1fb;--mute:#a9b3d6;--e:#4fc1c6;--c:#f28c28;--t:#6f80ff;--hot:#e8452c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,44px);font-weight:800;max-width:22ch}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;max-width:62ch;margin-top:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,20,51,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.brand{height:26px;width:auto;display:block}
+.logo{display:flex;align-items:center;gap:12px}
+.logo small{color:var(--mute);font-size:14px;border-left:1px solid var(--line);padding-left:12px}
+.links{display:flex;gap:18px;margin-left:auto;overflow-x:auto;white-space:nowrap}
+.links a{color:var(--mute);text-decoration:none;font-size:15px;padding:10px 0}
+.links a:hover{color:var(--ink)}
+#pres{border:1px solid var(--line);background:none;border-radius:999px;padding:9px 16px;font-size:14px;white-space:nowrap}
+@media(max-width:760px){.links{display:none}#pres{margin-left:auto}}
+@media(max-width:520px){nav .wrap{gap:10px}.brand{height:20px}.logo small{display:none}#pres{padding:8px 12px;font-size:13px}}
+</style>
+<nav><div class="wrap">
+<span class="logo"><svg class="brand" viewBox="0 0 1206 187" role="img" aria-label="Empleagilidad"><g transform="translate(0.000000,187.000000) scale(0.100000,-0.100000)"
+fill="#EFE6D2" stroke="none">
+<path d="M3725 1690 c-60 -4 -111 -8 -112 -9 -2 0 -3 -14 -3 -30 0 -26 4 -29
+41 -35 28 -5 53 -18 75 -40 l34 -34 0 -491 c0 -477 -1 -492 -20 -511 -11 -11
+-38 -23 -60 -26 -36 -6 -40 -9 -40 -35 l0 -29 255 0 255 0 0 28 c0 25 -6 30
+-41 41 -22 7 -49 21 -60 32 -18 18 -19 38 -19 584 l0 565 -97 -2 c-54 -1 -147
+-5 -208 -8z"/>
+<path fill="#F28C28" d="M7402 1680 c-130 -80 -70 -270 86 -270 76 0 143 53 156 126 10 50
+-26 120 -74 145 -47 25 -125 25 -168 -1z"/>
+<path fill="#FFFFFF" d="M7888 1691 c-64 -4 -119 -9 -121 -11 -2 -3 -7 -17 -11 -32 -6 -25 -4
+-28 19 -28 38 0 92 -25 104 -48 6 -12 11 -32 11 -46 0 -13 -40 -199 -90 -413
+-127 -551 -127 -554 -61 -623 65 -68 180 -79 319 -31 46 16 86 31 88 34 3 2 9
+19 14 37 l9 32 -37 -8 c-59 -14 -131 -9 -150 9 -10 11 -16 33 -15 64 0 27 53
+275 117 552 64 277 116 508 116 512 0 10 -125 9 -312 0z"/>
+<path fill="#F28C28" d="M8472 1681 c-131 -83 -71 -271 86 -271 140 0 206 151 108 249 -32 31
+-42 35 -98 39 -50 2 -70 -1 -96 -17z"/>
+<path fill="#FFFFFF" d="M9463 1691 c-67 -3 -126 -10 -132 -16 -5 -5 -11 -19 -13 -30 -3 -17
+5 -22 57 -32 65 -13 105 -46 105 -86 0 -20 -59 -298 -65 -305 -2 -2 -23 7 -47
+20 -38 20 -57 23 -158 23 -112 0 -117 -1 -194 -38 -177 -84 -296 -280 -296
+-487 0 -136 48 -237 132 -282 36 -19 58 -23 143 -23 90 0 105 3 155 28 30 16
+73 42 94 60 24 18 41 26 44 19 8 -26 47 -64 85 -84 62 -32 160 -30 267 7 63
+22 84 35 91 53 17 44 12 52 -23 41 -51 -14 -115 -11 -132 7 -39 38 -44 9 108
+663 59 250 106 458 106 463 0 9 -126 8 -327 -1z m-120 -531 c45 -43 43 -79
+-15 -324 l-53 -218 -42 -30 c-28 -21 -58 -32 -90 -35 -42 -4 -53 -1 -80 21
+-46 39 -57 82 -50 205 9 157 50 271 129 357 63 68 145 78 201 24z"/>
+<path fill="#FFFFFF" d="M11526 1693 c-61 -2 -115 -8 -122 -14 -6 -5 -14 -21 -17 -34 -4 -21
+0 -25 22 -25 75 0 141 -43 141 -92 0 -26 -58 -298 -65 -306 -2 -2 -23 7 -47
+19 -54 28 -176 37 -257 19 -131 -28 -256 -128 -323 -256 -103 -195 -87 -437
+35 -525 54 -39 106 -52 197 -47 82 4 150 31 223 90 21 16 39 28 41 27 1 -2 13
+-19 25 -37 56 -81 189 -99 335 -45 74 27 80 32 92 67 13 35 12 37 -4 31 -9 -4
+-44 -9 -78 -12 -66 -6 -88 6 -100 54 -5 16 36 212 115 552 67 289 121 529 121
+534 0 7 -93 7 -334 0z m-108 -539 c21 -22 32 -44 32 -63 0 -29 -97 -458 -107
+-474 -16 -27 -100 -67 -139 -67 -84 0 -124 61 -124 189 0 159 55 322 134 400
+72 70 146 76 204 15z"/>
+<path d="M490 1273 c-58 -9 -152 -49 -197 -82 -109 -83 -165 -199 -164 -343 1
+-188 90 -326 250 -388 76 -29 205 -43 284 -30 85 13 192 68 252 129 70 71 73
+80 41 106 l-27 22 -57 -57 c-71 -71 -135 -96 -224 -86 -139 14 -213 100 -225
+262 l-6 74 272 0 271 0 0 64 c0 174 -110 297 -290 326 -64 10 -132 11 -180 3z
+m128 -88 c33 -28 49 -80 54 -175 l3 -55 -127 -3 -128 -3 0 40 c0 81 21 144 60
+184 47 46 93 50 138 12z"/>
+<path d="M1625 1270 c-70 -10 -112 -30 -177 -83 l-57 -46 -3 57 -3 57 -145 -2
+c-80 -2 -169 -5 -197 -9 -50 -5 -53 -7 -53 -33 0 -23 6 -28 45 -39 33 -9 50
+-20 65 -45 19 -30 20 -50 20 -299 0 -254 -1 -269 -20 -288 -11 -11 -38 -23
+-60 -26 -36 -6 -40 -9 -40 -35 l0 -29 245 0 245 0 0 28 c0 25 -6 30 -40 41
+-22 6 -44 20 -50 31 -6 11 -10 114 -10 255 0 221 1 239 20 265 42 59 158 89
+209 54 46 -33 51 -65 51 -332 0 -272 1 -266 -58 -278 -27 -6 -32 -11 -32 -35
+l0 -29 230 0 230 0 0 29 c0 23 -6 30 -26 35 -14 4 -37 18 -50 31 l-24 24 0
+239 0 238 33 31 c64 61 147 81 195 47 53 -37 57 -60 57 -325 0 -271 -1 -274
+-61 -285 -29 -5 -34 -10 -34 -35 l0 -29 240 0 240 0 0 29 c0 25 -5 30 -45 41
+-24 7 -50 19 -57 28 -10 11 -14 88 -18 286 -5 257 -6 273 -28 313 -53 101
+-146 141 -281 122 -78 -11 -127 -35 -199 -96 -29 -25 -54 -44 -55 -42 -48 74
+-65 91 -111 113 -59 28 -120 36 -191 26z"/>
+<path d="M3207 1269 c-58 -9 -129 -42 -173 -81 l-33 -29 -3 48 -3 48 -150 -2
+c-82 -2 -174 -5 -202 -9 -51 -5 -53 -7 -53 -35 0 -16 5 -29 13 -29 42 0 90
+-24 107 -53 19 -30 20 -54 20 -475 l0 -443 -23 -23 c-14 -14 -42 -26 -70 -30
+-44 -7 -47 -9 -47 -37 l0 -29 290 0 290 0 0 30 c0 26 -4 30 -37 35 -126 21
+-133 32 -133 197 0 71 2 128 5 128 3 0 25 -10 48 -22 36 -19 58 -23 152 -23
+105 0 114 2 177 33 105 52 187 151 218 264 18 68 9 228 -18 301 -62 170 -208
+262 -375 236z m9 -140 c75 -46 109 -156 101 -329 -6 -137 -30 -213 -82 -259
+-69 -61 -164 -45 -210 34 -25 41 -25 45 -25 277 0 231 0 235 23 255 37 34 60
+42 111 43 32 0 60 -7 82 -21z"/>
+<path d="M4540 1273 c-49 -7 -146 -46 -187 -74 -129 -89 -196 -247 -173 -408
+31 -219 158 -336 391 -362 178 -20 346 50 441 184 l22 30 -28 22 -27 22 -57
+-57 c-71 -71 -135 -96 -224 -86 -139 14 -216 103 -226 264 l-5 72 273 0 273 0
+-5 78 c-3 49 -13 96 -28 129 -26 60 -92 126 -153 153 -71 31 -203 47 -287 33z
+m130 -91 c34 -35 50 -87 50 -169 l0 -63 -126 0 -127 0 5 69 c9 119 59 190 136
+191 24 0 42 -8 62 -28z"/>
+<path fill="#FFFFFF" d="M5429 1256 c-124 -36 -238 -132 -303 -255 -50 -96 -66 -157 -66 -261
+0 -103 10 -144 53 -207 47 -70 100 -96 207 -101 78 -4 91 -2 150 25 36 17 83
+45 105 62 l40 33 15 -24 c44 -68 131 -105 223 -93 60 7 192 51 205 68 5 7 12
+25 16 41 6 25 5 28 -11 21 -41 -17 -122 -18 -148 -1 -22 14 -25 24 -24 69 0
+28 31 178 68 332 37 154 65 283 61 288 -3 4 -61 -4 -128 -18 l-122 -24 -52 26
+c-45 23 -68 27 -148 30 -57 1 -113 -3 -141 -11z m231 -81 c65 -34 66 -78 2
+-342 -52 -215 -59 -231 -124 -264 -77 -39 -146 -17 -174 56 -25 66 -15 233 19
+333 25 72 72 155 105 185 51 46 119 59 172 32z"/>
+<path fill="#FFFFFF" d="M6459 1257 c-166 -47 -311 -208 -355 -394 -20 -86 -14 -210 14 -274
+71 -164 288 -208 461 -94 29 20 56 33 59 31 8 -9 -30 -144 -57 -203 -37 -76
+-76 -122 -126 -144 -61 -28 -72 -25 -100 32 -37 72 -100 137 -146 151 -85 25
+-159 -28 -159 -115 0 -100 108 -157 300 -157 271 0 459 134 543 390 29 86 173
+767 165 776 -3 3 -61 -6 -128 -21 l-122 -25 -56 27 c-48 23 -71 28 -152 30
+-55 2 -114 -3 -141 -10z m257 -101 c26 -26 34 -42 34 -70 0 -53 -79 -437 -95
+-462 -21 -32 -94 -64 -149 -64 -39 0 -53 5 -76 28 -33 33 -50 87 -50 158 0
+174 87 379 180 426 19 10 55 18 79 18 36 0 49 -6 77 -34z"/>
+<path fill="#FFFFFF" d="M7205 1246 c-99 -33 -104 -35 -110 -59 -17 -60 -20 -56 27 -40 52 18
+117 11 135 -13 23 -32 14 -108 -32 -270 -75 -261 -71 -343 18 -402 36 -24 50
+-27 131 -27 76 0 103 5 163 28 81 32 78 29 87 74 l7 31 -43 -15 c-54 -18 -124
+-10 -138 17 -19 36 -10 108 37 271 37 131 47 180 47 246 1 67 -3 86 -20 110
+-53 74 -176 93 -309 49z"/>
+<path fill="#FFFFFF" d="M8270 1245 c-94 -31 -98 -34 -110 -74 l-9 -32 32 8 c57 14 129 8 144
+-13 22 -29 10 -119 -37 -284 -55 -187 -63 -288 -28 -339 40 -59 80 -76 183
+-76 75 0 102 5 162 28 64 25 74 33 81 60 5 18 8 33 7 35 -2 2 -22 -2 -45 -8
+-55 -15 -117 -4 -131 23 -18 33 -4 131 41 287 53 182 60 284 21 339 -53 73
+-172 91 -311 46z"/>
+<path fill="#FFFFFF" d="M10136 1259 c-52 -13 -146 -64 -195 -106 -51 -43 -134 -167 -155
+-230 -36 -110 -37 -260 -2 -344 41 -99 125 -149 248 -149 90 0 162 27 236 87
+43 35 46 36 56 18 43 -76 137 -113 244 -96 66 10 166 43 188 62 7 5 14 23 16
+40 4 24 2 29 -11 24 -42 -17 -121 -17 -146 -1 -39 26 -33 84 40 388 60 248 71
+308 61 308 -2 0 -58 -11 -124 -25 l-122 -24 -52 26 c-44 22 -68 27 -148 29
+-52 2 -112 -1 -134 -7z m223 -83 c32 -17 51 -54 51 -100 0 -34 -83 -404 -100
+-444 -14 -32 -97 -82 -137 -82 -89 0 -123 53 -123 192 0 286 160 511 309 434z"/>
+</g></svg><small>jobbox</small></span>
+<div class="links"><a href="#ciclo">El ciclo</a><a href="#porque">Por qué ahora</a><a href="#momentos">Los tres momentos</a><a href="#crecer">Crecer</a><a href="#evidencia">Evidencia</a><a href="#hablemos">Hablemos</a></div>
+<button id="pres" type="button">Modo presentación</button>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,56px);font-weight:800;letter-spacing:-1px}
+.bridge{margin-top:20px;font:500 19px/1.4 "Red Hat Display",sans-serif;color:var(--ink);border-left:3px solid var(--c);padding-left:14px;max-width:44ch}
+.who{margin-top:28px}
+.who p{font-size:14px;color:var(--mute);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.msg{margin-top:16px;color:var(--mute);font-size:15px;min-height:3em;max-width:52ch}
+.cyc{position:relative}
+#wheel{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+#wheel .arc{cursor:pointer;transition:opacity .25s}
+#wheel .arc.dim{opacity:.22}
+#wheel .arc:hover path{filter:brightness(1.12)}
+#wheel text{font-family:"Red Hat Display",sans-serif}
+.hint{text-align:center;color:var(--mute);font-size:14px;margin-top:8px}
+.panel{margin-top:12px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px}
+.panel h3{font-size:24px;font-weight:800}
+.panel .sub{color:var(--mute);margin:6px 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:5px 10px;border-radius:999px;background:#1a2758;display:inline-flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+.s-op{background:var(--e)}.s-pi{background:var(--c)}.s-rm{border:2px solid var(--t);background:none}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:13px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.panel{padding:16px}.panel h3{font-size:21px}.chips button{font-size:14px;padding:8px 14px}}
+</style>
+<header class="band" id="ciclo"><div class="wrap hero">
+<div>
+<h1>IA aplicada a la empleabilidad en todo el ciclo de carrera</h1>
+<p class="lead">Una sola plataforma acompaña a las personas cuando entran al mercado laboral, cuando crecen en su organización y cuando les toca transitar hacia un nuevo empleo o un negocio propio. Y a quienes las acompañan, les muestra con datos lo que logran.</p>
+<p class="bridge">Acompañamos a los que se quedan a ser más productivos y a los que salen a transitar con dignidad.</p>
+<div class="who">
+<p>¿Desde dónde nos miras?</p>
+<div class="chips" id="aud"></div>
+<p class="msg" id="audmsg"></p>
+</div>
+</div>
+<div class="cyc">
+<svg id="wheel" viewBox="-4 -4 528 528" role="img" aria-label="Ciclo de carrera: entrar, crecer y transitar alrededor de una lógica común"></svg>
+<p class="hint">Toca un momento para ver su detalle</p>
+<div class="panel" id="panel" aria-live="polite"></div>
+<div class="legend"><span><i class="dot s-op"></i>Disponible hoy</span><span><i class="dot s-pi"></i>En piloto</span><span><i class="dot s-rm"></i>En cocreación</span></div>
+</div>
+</div></header>
+
+<style>
+#porque{background:var(--bg2)}
+.gap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:32px;align-items:stretch}
+.frag{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.frag div{border:1px dashed #3a4a8a;border-radius:14px;padding:16px}
+.frag b{display:block;font:700 17px "Red Hat Display",sans-serif;margin-bottom:6px}
+.frag span{color:var(--mute);font-size:15px}
+.one{border-radius:18px;padding:clamp(20px,3vw,32px);background:linear-gradient(135deg,#16245c,#0e1a46);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.one h3{font-size:clamp(24px,3vw,32px);font-weight:800}
+.one p{color:var(--mute);margin-top:10px}
+.bars{margin-top:20px;display:grid;gap:8px}
+.bars i{display:block;height:10px;border-radius:5px}
+@media(max-width:820px){.gap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="porque"><div class="wrap">
+<h2>La IA está transformando los trabajos más rápido que las herramientas para acompañarlos</h2>
+<p class="lead">Las organizaciones necesitan ser más eficientes y, a la vez, cuidar y desarrollar a su gente en esa transformación. Hoy las soluciones llegan por partes.</p>
+<div class="gap">
+<div class="frag" id="frag"></div>
+<div class="one">
+<h3>Una sola plataforma, una sola lógica</h3>
+<p>El mismo perfil de la persona, el mismo acompañamiento y la misma medición, desde que entra al mercado hasta que transita a su siguiente etapa.</p>
+<div class="bars"><i style="background:var(--e);width:100%"></i><i style="background:var(--c);width:100%"></i><i style="background:var(--t);width:100%"></i></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.logic{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:32px}
+.logic div{padding:20px 0;border-top:2px solid var(--ink)}
+.logic b{font:800 22px "Red Hat Display",sans-serif;display:block}
+.logic p{color:var(--mute);margin-top:8px;font-size:15px}
+</style>
+<section class="band" id="logica"><div class="wrap">
+<h2>Lo que se repite en los tres momentos</h2>
+<div class="logic">
+<div><b>IA disponible siempre</b><p>jobbi, un copiloto empático 24/7 que alienta, confronta y orienta según el perfil, el avance y el ánimo de cada persona.</p></div>
+<div><b>Metodología propia</b><p><i>Empleagilidad</i>, publicada como libro: rutas y acciones medibles, no consejos genéricos.</p></div>
+<div><b>Personas que acompañan</b><p>Coaches, coordinadores y líderes intervienen donde marcan la diferencia; la IA absorbe lo operativo.</p></div>
+<div><b>Todo medido</b><p>Un perfil vivo de cada persona y tableros para quien la acompaña: quién avanza, quién se detuvo y qué logra.</p></div>
+</div>
+</div></section>
+
+<style>
+#momentos{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:32px;align-items:start}
+.card{border-radius:18px;background:var(--bg);border:1px solid var(--line);overflow:hidden;transition:opacity .25s}
+.card.dim{opacity:.35}
+.card .top{padding:22px 22px 18px;color:#0b1433}
+.card .top h3{font-size:30px;font-weight:800}
+.card .top p{font-weight:600;margin-top:4px}
+.card .body{padding:20px 22px 24px;display:grid;gap:16px}
+.card h4{margin:0 0 6px;font:700 14px "Red Hat Text",sans-serif;color:var(--mute)}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:4px 0}
+.comp{display:grid;gap:8px}
+.comp div{display:flex;gap:10px;align-items:flex-start}
+.comp .dot{margin-top:7px}
+.comp small{display:block;color:var(--mute);font-size:14px}
+.comp .hide{display:none}
+.tog{justify-self:start;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:600;font-size:15px}
+.tog::after{content:" ▾"}.tog[aria-expanded=true]::after{content:" ▴"}
+.more{display:grid;gap:16px}.more[hidden]{display:none}
+</style>
+<section class="band" id="momentos"><div class="wrap">
+<h2>Tres momentos de la carrera, un mismo acompañamiento</h2>
+<p class="lead">Cada momento resuelve un problema distinto para un comprador distinto. Indicamos con honestidad qué está disponible hoy, qué está en piloto y qué estamos construyendo con nuestros clientes.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.6fr);gap:clamp(16px,3vw,40px);align-items:center;margin-top:36px}
+.proj{background:var(--c);color:#0b1433;border-radius:20px;padding:clamp(22px,3vw,36px)}
+.proj b{font:800 clamp(24px,3vw,34px)/1.05 "Red Hat Display",sans-serif;display:block}
+.proj p{margin-top:12px;font-weight:500}
+.proj ol{margin:16px 0 0;padding-left:20px;font-size:15px}
+.arrow{font:800 40px "Red Hat Display",sans-serif;color:var(--c)}
+.gains{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px}
+.gains>div{border:1px solid var(--line);border-radius:18px;padding:20px}
+.gains h3{font-size:20px;font-weight:800;margin-bottom:10px}
+.gains ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.gains li b{display:block}
+.gains li span{color:var(--mute);font-size:14px}
+.emp ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.real{margin-top:28px;border:1px solid var(--c);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.real h3{font-size:22px;font-weight:800;color:var(--c)}
+.real p{color:var(--mute);margin-top:8px;max-width:75ch}
+.rtags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.rtags span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;background:var(--bg2)}
+.note{margin-top:18px;color:var(--mute);font-size:14px;max-width:80ch}
+@media(max-width:980px){.flow{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);justify-self:center}.gains{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="crecer"><div class="wrap">
+<h2>Crecer: convertir a tus profesionales con potencial en intraemprendedores</h2>
+<p class="lead">El componente que estamos cocreando con empresas. El proyecto no es el fin, es el vehículo: mientras la persona lo impulsa, desarrolla iniciativa, colaboración, liderazgo y comunicación, y deja evidencia de lo que logra.</p>
+<div class="flow">
+<div class="proj"><b>Un proyecto real</b><p>Propuesto por la persona o planteado por la empresa como desafío.</p>
+<ol><li>Identificar el problema</li><li>Profundizar y buscar evidencia</li><li>Proponer y validar</li><li>Movilizar a otros y ejecutar</li><li>Presentar resultados</li></ol></div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="gains">
+<div><h3>Para la persona</h3><ul>
+<li><b>Más productividad</b><span>Resultados visibles en su labor</span></li>
+<li><b>Capacidades aplicadas</b><span>Aprendidas haciendo, no en un curso</span></li>
+<li><b>Un portafolio de evidencias</b><span>Que respalda su crecimiento</span></li>
+</ul></div>
+<div class="emp"><h3>Para la empresa</h3><ul id="emp"></ul></div>
+</div>
+</div>
+<div class="real"><h3>Indicadores reales, no teóricos</h3><p>Se miden durante la propia ejecución de los proyectos, no en una encuesta ni en un curso. Así la organización descubre información que normalmente no ve y puede volverse más ágil y efectiva.</p>
+<div class="rtags"><span>Mapa de contactos y colaboración</span><span>Fluidez de las iniciativas</span><span>Obstáculos en el camino</span><span>Coaching interno</span><span>Capacidades demostradas</span></div></div>
+<p class="note">Cuidamos a las personas: participación voluntaria, cada quien sabe qué se registra y quién lo ve, la empresa recibe patrones agregados y no hay rankings ocultos. Se evalúan las capacidades demostradas en el proceso, no solo el éxito del proyecto.</p>
+</div></section>
+
+<style>
+#evidencia{background:var(--e);color:#0b1433}
+#evidencia .lead{color:#0b1433;opacity:.8}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0 16px;margin-top:32px;border-top:2px solid #0b1433}
+.figs div{padding:20px 16px 20px 0;border-bottom:1px solid rgba(11,20,51,.25)}
+.figs b{font:800 clamp(36px,5vw,56px)/1 "Red Hat Display",sans-serif;display:block}
+.figs .tg{display:inline-block;margin-top:10px;font:700 12px "Red Hat Text",sans-serif;font-style:normal;background:#3ea7ac;color:#0b1433;padding:3px 10px;border-radius:999px}
+.figs span{display:block;margin-top:8px;font-weight:600}
+.figs small{display:block;margin-top:4px;font-size:13px;opacity:.75}
+.eco{margin-top:24px;font-weight:600}
+.cut{margin-top:14px;font-size:13px;opacity:.75}
+.awh{margin-top:36px;font-size:24px;font-weight:800}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;margin-top:14px}
+.awards div{background:#0b1433 url(data:image/webp;base64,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) center/88% auto no-repeat;color:#eef1fb;border-radius:14px;padding:26px 24%;min-height:118px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.awards b{font:800 18px/1.15 "Red Hat Display",sans-serif;display:block}
+.awards span{display:block;margin-top:6px;font-size:13px;color:#a9b3d6}
+</style>
+<section class="band" id="evidencia"><div class="wrap">
+<h2>Lo que ya hemos construido</h2>
+<p class="lead">Datos de toda nuestra plataforma, en todas las instituciones que la usan. La colocación la medimos junto con cada cliente, frente a una línea base.</p>
+<div class="figs" id="figs"></div>
+<p class="cut">Corte al 13 de diciembre de 2026.</p>
+<h3 class="awh">jobbox, en uso</h3>
+<div class="figs" id="jfigs"></div>
+<p class="cut">Telemetría de jobbox del 14 de abril al 21 de septiembre de 2026.</p>
+<h3 class="awh">Premios y programas</h3>
+<div class="awards" id="awards"></div>
+<p class="eco">Ecosistema: BID Lab · Tec de Monterrey · ProInnóvate · Endeavor Perú · Continental Florida University</p>
+</div></section>
+
+<style>
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 32px;margin-top:32px}
+.diff>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.diff i{width:12px;height:12px;border-radius:3px;margin-top:6px;background:var(--e)}
+.diff b{font:700 18px "Red Hat Display",sans-serif}
+.diff p{color:var(--mute);font-size:15px;margin-top:4px}
+</style>
+<section class="band" id="diferencia"><div class="wrap">
+<h2>Por qué jobbox</h2>
+<div class="diff" id="diff"></div>
+</div></section>
+
+<style>
+#hablemos{background:var(--bg2)}
+.cta{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+.ask{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.ask span{padding:10px 18px;border-radius:999px;font:700 17px "Red Hat Display",sans-serif;color:#0b1433}
+.sign b{font:800 22px "Red Hat Display",sans-serif;display:block}
+.sign p{color:var(--mute)}
+.mail{color:var(--c);font:700 18px "Red Hat Display",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{text-decoration:underline}
+footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+footer .brand{height:20px}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:800px){.cta{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="hablemos"><div class="wrap cta">
+<div>
+<h2>¿Dónde está hoy tu mayor desafío con tu gente?</h2>
+<div class="ask"><span style="background:var(--e)">Entrar</span><span style="background:var(--c)">Crecer</span><span style="background:var(--t)">Transitar</span></div>
+<p class="lead">Empezamos por escucharte y proponemos un piloto acotado, con indicadores definidos contigo desde el inicio.</p>
+</div>
+<div class="sign"><b>Giancarlo Raicovi</b><p>Founder &amp; CEO · jobbox</p><p style="margin-top:10px">Autor de <i>Empleagilidad</i></p><p style="margin-top:16px"><a class="mail" href="mailto:giancarlo@empleagilidad.com">giancarlo@empleagilidad.com</a></p></div>
+</div></section>
+<footer><svg class="brand" viewBox="0 0 1206 187" role="img" aria-label="Empleagilidad"><g transform="translate(0.000000,187.000000) scale(0.100000,-0.100000)"
+fill="#EFE6D2" stroke="none">
+<path d="M3725 1690 c-60 -4 -111 -8 -112 -9 -2 0 -3 -14 -3 -30 0 -26 4 -29
+41 -35 28 -5 53 -18 75 -40 l34 -34 0 -491 c0 -477 -1 -492 -20 -511 -11 -11
+-38 -23 -60 -26 -36 -6 -40 -9 -40 -35 l0 -29 255 0 255 0 0 28 c0 25 -6 30
+-41 41 -22 7 -49 21 -60 32 -18 18 -19 38 -19 584 l0 565 -97 -2 c-54 -1 -147
+-5 -208 -8z"/>
+<path fill="#F28C28" d="M7402 1680 c-130 -80 -70 -270 86 -270 76 0 143 53 156 126 10 50
+-26 120 -74 145 -47 25 -125 25 -168 -1z"/>
+<path fill="#FFFFFF" d="M7888 1691 c-64 -4 -119 -9 -121 -11 -2 -3 -7 -17 -11 -32 -6 -25 -4
+-28 19 -28 38 0 92 -25 104 -48 6 -12 11 -32 11 -46 0 -13 -40 -199 -90 -413
+-127 -551 -127 -554 -61 -623 65 -68 180 -79 319 -31 46 16 86 31 88 34 3 2 9
+19 14 37 l9 32 -37 -8 c-59 -14 -131 -9 -150 9 -10 11 -16 33 -15 64 0 27 53
+275 117 552 64 277 116 508 116 512 0 10 -125 9 -312 0z"/>
+<path fill="#F28C28" d="M8472 1681 c-131 -83 -71 -271 86 -271 140 0 206 151 108 249 -32 31
+-42 35 -98 39 -50 2 -70 -1 -96 -17z"/>
+<path fill="#FFFFFF" d="M9463 1691 c-67 -3 -126 -10 -132 -16 -5 -5 -11 -19 -13 -30 -3 -17
+5 -22 57 -32 65 -13 105 -46 105 -86 0 -20 -59 -298 -65 -305 -2 -2 -23 7 -47
+20 -38 20 -57 23 -158 23 -112 0 -117 -1 -194 -38 -177 -84 -296 -280 -296
+-487 0 -136 48 -237 132 -282 36 -19 58 -23 143 -23 90 0 105 3 155 28 30 16
+73 42 94 60 24 18 41 26 44 19 8 -26 47 -64 85 -84 62 -32 160 -30 267 7 63
+22 84 35 91 53 17 44 12 52 -23 41 -51 -14 -115 -11 -132 7 -39 38 -44 9 108
+663 59 250 106 458 106 463 0 9 -126 8 -327 -1z m-120 -531 c45 -43 43 -79
+-15 -324 l-53 -218 -42 -30 c-28 -21 -58 -32 -90 -35 -42 -4 -53 -1 -80 21
+-46 39 -57 82 -50 205 9 157 50 271 129 357 63 68 145 78 201 24z"/>
+<path fill="#FFFFFF" d="M11526 1693 c-61 -2 -115 -8 -122 -14 -6 -5 -14 -21 -17 -34 -4 -21
+0 -25 22 -25 75 0 141 -43 141 -92 0 -26 -58 -298 -65 -306 -2 -2 -23 7 -47
+19 -54 28 -176 37 -257 19 -131 -28 -256 -128 -323 -256 -103 -195 -87 -437
+35 -525 54 -39 106 -52 197 -47 82 4 150 31 223 90 21 16 39 28 41 27 1 -2 13
+-19 25 -37 56 -81 189 -99 335 -45 74 27 80 32 92 67 13 35 12 37 -4 31 -9 -4
+-44 -9 -78 -12 -66 -6 -88 6 -100 54 -5 16 36 212 115 552 67 289 121 529 121
+534 0 7 -93 7 -334 0z m-108 -539 c21 -22 32 -44 32 -63 0 -29 -97 -458 -107
+-474 -16 -27 -100 -67 -139 -67 -84 0 -124 61 -124 189 0 159 55 322 134 400
+72 70 146 76 204 15z"/>
+<path d="M490 1273 c-58 -9 -152 -49 -197 -82 -109 -83 -165 -199 -164 -343 1
+-188 90 -326 250 -388 76 -29 205 -43 284 -30 85 13 192 68 252 129 70 71 73
+80 41 106 l-27 22 -57 -57 c-71 -71 -135 -96 -224 -86 -139 14 -213 100 -225
+262 l-6 74 272 0 271 0 0 64 c0 174 -110 297 -290 326 -64 10 -132 11 -180 3z
+m128 -88 c33 -28 49 -80 54 -175 l3 -55 -127 -3 -128 -3 0 40 c0 81 21 144 60
+184 47 46 93 50 138 12z"/>
+<path d="M1625 1270 c-70 -10 -112 -30 -177 -83 l-57 -46 -3 57 -3 57 -145 -2
+c-80 -2 -169 -5 -197 -9 -50 -5 -53 -7 -53 -33 0 -23 6 -28 45 -39 33 -9 50
+-20 65 -45 19 -30 20 -50 20 -299 0 -254 -1 -269 -20 -288 -11 -11 -38 -23
+-60 -26 -36 -6 -40 -9 -40 -35 l0 -29 245 0 245 0 0 28 c0 25 -6 30 -40 41
+-22 6 -44 20 -50 31 -6 11 -10 114 -10 255 0 221 1 239 20 265 42 59 158 89
+209 54 46 -33 51 -65 51 -332 0 -272 1 -266 -58 -278 -27 -6 -32 -11 -32 -35
+l0 -29 230 0 230 0 0 29 c0 23 -6 30 -26 35 -14 4 -37 18 -50 31 l-24 24 0
+239 0 238 33 31 c64 61 147 81 195 47 53 -37 57 -60 57 -325 0 -271 -1 -274
+-61 -285 -29 -5 -34 -10 -34 -35 l0 -29 240 0 240 0 0 29 c0 25 -5 30 -45 41
+-24 7 -50 19 -57 28 -10 11 -14 88 -18 286 -5 257 -6 273 -28 313 -53 101
+-146 141 -281 122 -78 -11 -127 -35 -199 -96 -29 -25 -54 -44 -55 -42 -48 74
+-65 91 -111 113 -59 28 -120 36 -191 26z"/>
+<path d="M3207 1269 c-58 -9 -129 -42 -173 -81 l-33 -29 -3 48 -3 48 -150 -2
+c-82 -2 -174 -5 -202 -9 -51 -5 -53 -7 -53 -35 0 -16 5 -29 13 -29 42 0 90
+-24 107 -53 19 -30 20 -54 20 -475 l0 -443 -23 -23 c-14 -14 -42 -26 -70 -30
+-44 -7 -47 -9 -47 -37 l0 -29 290 0 290 0 0 30 c0 26 -4 30 -37 35 -126 21
+-133 32 -133 197 0 71 2 128 5 128 3 0 25 -10 48 -22 36 -19 58 -23 152 -23
+105 0 114 2 177 33 105 52 187 151 218 264 18 68 9 228 -18 301 -62 170 -208
+262 -375 236z m9 -140 c75 -46 109 -156 101 -329 -6 -137 -30 -213 -82 -259
+-69 -61 -164 -45 -210 34 -25 41 -25 45 -25 277 0 231 0 235 23 255 37 34 60
+42 111 43 32 0 60 -7 82 -21z"/>
+<path d="M4540 1273 c-49 -7 -146 -46 -187 -74 -129 -89 -196 -247 -173 -408
+31 -219 158 -336 391 -362 178 -20 346 50 441 184 l22 30 -28 22 -27 22 -57
+-57 c-71 -71 -135 -96 -224 -86 -139 14 -216 103 -226 264 l-5 72 273 0 273 0
+-5 78 c-3 49 -13 96 -28 129 -26 60 -92 126 -153 153 -71 31 -203 47 -287 33z
+m130 -91 c34 -35 50 -87 50 -169 l0 -63 -126 0 -127 0 5 69 c9 119 59 190 136
+191 24 0 42 -8 62 -28z"/>
+<path fill="#FFFFFF" d="M5429 1256 c-124 -36 -238 -132 -303 -255 -50 -96 -66 -157 -66 -261
+0 -103 10 -144 53 -207 47 -70 100 -96 207 -101 78 -4 91 -2 150 25 36 17 83
+45 105 62 l40 33 15 -24 c44 -68 131 -105 223 -93 60 7 192 51 205 68 5 7 12
+25 16 41 6 25 5 28 -11 21 -41 -17 -122 -18 -148 -1 -22 14 -25 24 -24 69 0
+28 31 178 68 332 37 154 65 283 61 288 -3 4 -61 -4 -128 -18 l-122 -24 -52 26
+c-45 23 -68 27 -148 30 -57 1 -113 -3 -141 -11z m231 -81 c65 -34 66 -78 2
+-342 -52 -215 -59 -231 -124 -264 -77 -39 -146 -17 -174 56 -25 66 -15 233 19
+333 25 72 72 155 105 185 51 46 119 59 172 32z"/>
+<path fill="#FFFFFF" d="M6459 1257 c-166 -47 -311 -208 -355 -394 -20 -86 -14 -210 14 -274
+71 -164 288 -208 461 -94 29 20 56 33 59 31 8 -9 -30 -144 -57 -203 -37 -76
+-76 -122 -126 -144 -61 -28 -72 -25 -100 32 -37 72 -100 137 -146 151 -85 25
+-159 -28 -159 -115 0 -100 108 -157 300 -157 271 0 459 134 543 390 29 86 173
+767 165 776 -3 3 -61 -6 -128 -21 l-122 -25 -56 27 c-48 23 -71 28 -152 30
+-55 2 -114 -3 -141 -10z m257 -101 c26 -26 34 -42 34 -70 0 -53 -79 -437 -95
+-462 -21 -32 -94 -64 -149 -64 -39 0 -53 5 -76 28 -33 33 -50 87 -50 158 0
+174 87 379 180 426 19 10 55 18 79 18 36 0 49 -6 77 -34z"/>
+<path fill="#FFFFFF" d="M7205 1246 c-99 -33 -104 -35 -110 -59 -17 -60 -20 -56 27 -40 52 18
+117 11 135 -13 23 -32 14 -108 -32 -270 -75 -261 -71 -343 18 -402 36 -24 50
+-27 131 -27 76 0 103 5 163 28 81 32 78 29 87 74 l7 31 -43 -15 c-54 -18 -124
+-10 -138 17 -19 36 -10 108 37 271 37 131 47 180 47 246 1 67 -3 86 -20 110
+-53 74 -176 93 -309 49z"/>
+<path fill="#FFFFFF" d="M8270 1245 c-94 -31 -98 -34 -110 -74 l-9 -32 32 8 c57 14 129 8 144
+-13 22 -29 10 -119 -37 -284 -55 -187 -63 -288 -28 -339 40 -59 80 -76 183
+-76 75 0 102 5 162 28 64 25 74 33 81 60 5 18 8 33 7 35 -2 2 -22 -2 -45 -8
+-55 -15 -117 -4 -131 23 -18 33 -4 131 41 287 53 182 60 284 21 339 -53 73
+-172 91 -311 46z"/>
+<path fill="#FFFFFF" d="M10136 1259 c-52 -13 -146 -64 -195 -106 -51 -43 -134 -167 -155
+-230 -36 -110 -37 -260 -2 -344 41 -99 125 -149 248 -149 90 0 162 27 236 87
+43 35 46 36 56 18 43 -76 137 -113 244 -96 66 10 166 43 188 62 7 5 14 23 16
+40 4 24 2 29 -11 24 -42 -17 -121 -17 -146 -1 -39 26 -33 84 40 388 60 248 71
+308 61 308 -2 0 -58 -11 -124 -25 l-122 -24 -52 26 c-44 22 -68 27 -148 29
+-52 2 -112 -1 -134 -7z m223 -83 c32 -17 51 -54 51 -100 0 -34 -83 -404 -100
+-444 -14 -32 -97 -82 -137 -82 -89 0 -123 53 -123 192 0 286 160 511 309 434z"/>
+</g></svg><span>jobbox · IA aplicada a la empleabilidad · Perú y Latinoamérica · giancarlo@empleagilidad.com</span></footer>
+
+<style>
+#pbar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:9;display:none;gap:8px;background:var(--ink);color:var(--bg);padding:6px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.4);align-items:center}
+#pbar.on{display:flex}
+#pbar button{background:none;border:0;min-width:44px;min-height:44px;border-radius:999px;font-weight:700;color:var(--bg)}
+#pbar span{font-size:14px;padding:0 6px}
+</style>
+<div id="pbar"><button id="pp" type="button" aria-label="Anterior">←</button><span id="pn"></span><button id="px" type="button" aria-label="Siguiente">→</button><button id="pq" type="button" aria-label="Salir">✕</button></div>
+
+<script>
+{
+const M={
+e:{n:'Entrar',k:'Inserción laboral',col:'var(--e)',sub:'Para estudiantes, egresados, beneficiarios de fundaciones y personas que buscan por su cuenta.',buy:'Universidades, institutos, fundaciones y personas',
+ prob:['Miles de personas y pocos acompañantes','Seguimiento disperso: no se sabe quién dejó de avanzar','Se mide la asistencia, no la conversión al empleo'],
+ comp:[['op','Diagnóstico, CV con IA y análisis de LinkedIn','CV en menos de un minuto, puntaje ATS y perfil optimizado'],['op','Simulador de entrevistas por competencias','Con análisis de lenguaje no verbal'],['op','Expediente vivo','Mucho más que un CV: esfuerzo, competencias y resultados'],['op','Alertas tempranas y tablero por sede o cohorte','El equipo atiende una lista corta, no a todos'],['op','Tres caminos al empleo','La red de empresas de la institución, firmas de selección aliadas y el mercado abierto'],['op','Ruta Emprendedora','De la idea a un producto mínimo validado'],['op','Vitrina de talento','Un evento donde los mejores se presentan ante empleadores']]},
+c:{n:'Crecer',k:'Gestión de carrera',col:'var(--c)',sub:'Para profesionales y ejecutivos en ejercicio con potencial para convertirse en intraemprendedores.',buy:'Empresas: RR. HH. y desarrollo de talento',
+ prob:['Gerentes sin tiempo para desarrollar a sus equipos','Talento con potencial que el organigrama no muestra','Ideas internas que se traban sin que nadie sepa dónde','Personas que salen a buscar afuera el crecimiento que no ven adentro'],
+ comp:[['rm','Desarrollo mediante proyectos reales','Capacidades que se desarrollan haciendo'],['rm','Inventario de talento y rutas internas','Capacidades demostradas por persona y por equipo'],['rm','Mapa de líderes emergentes','Quién moviliza a otros, más allá del cargo'],['rm','Portafolio de iniciativas','Proyectos de mejora visibles para la empresa'],['rm','Índice de fluidez intraemprendedora','Un número que muestra con qué facilidad avanzan las iniciativas internas'],['rm','Radar de cuellos de botella','Dónde se traban las ideas: aprobaciones, recursos, áreas o procesos']]},
+t:{n:'Transitar',k:'Recolocación laboral',col:'var(--t)',sub:'Para colaboradores que salen de una organización o que la reciben como beneficio, incluidos profesionales 50+.',buy:'Empresas, gobiernos, multilaterales y fundaciones',
+ prob:['El outplacement tradicional es caro y llega a pocos','La conversación de salida queda en manos de líderes que nadie preparó','El talento 50+ está bloqueado, no perdido'],
+ comp:[['pi','Exit Copilot','Prepara a los líderes para conversaciones de transición claras y empáticas','x'],['op','Ruta Corporativa','Diagnóstico, jobbi 24/7, networking estratégico y conexión con quien decide'],['op','Ruta Emprendedora','Convertir la experiencia en un negocio propio'],['op','jobbox Silver 50+','Las mismas rutas, pensadas para profesionales 50+'],['op','Como beneficio para colaboradores','Sin estar atado a un proceso de salida','x']]}
+};
+const ST={op:'Disponible hoy',pi:'En piloto',rm:'En cocreación'};
+const A=[
+{id:'todos',l:'Ver todo',on:['e','c','t'],m:'El ciclo completo: un mismo acompañamiento, de la primera búsqueda a la siguiente etapa.'},
+{id:'uni',l:'Universidad o instituto',on:['e'],m:'Acompaña a cada estudiante hasta el empleo y demuestra con datos lo que logra. La misma plataforma sigue con tus egresados cuando crecen.'},
+{id:'fun',l:'Fundación',on:['e','t'],m:'Que ninguna beca se pierda por inactividad y que tu directorio vea evidencia de impacto, no solo asistencia.'},
+{id:'emp',l:'Empresa',on:['c','t'],m:'Acompaña a los que se quedan a ser más productivos y a los que salen a transitar con dignidad, en una sola relación.'},
+{id:'gre',l:'Gremio o institución',on:['e','c','t'],m:'Infraestructura de empleabilidad para el sector: formar, desarrollar y reconvertir el talento en la transformación del trabajo.'}
+];
+let aud='todos',sel='e';
+const $=s=>document.querySelector(s);
+
+$('#aud').innerHTML=A.map(a=>`<button type="button" id="a-${a.id}" data-a="${a.id}" aria-pressed="${a.id===aud}">${a.l}</button>`).join('');
+
+const R=255,r=122,cx=260,cy=260;
+const pt=(a,rad)=>[cx+rad*Math.cos(a),cy+rad*Math.sin(a)];
+const seg=(a0,a1)=>{const g=.05,[x0,y0]=pt(a0+g,R),[x1,y1]=pt(a1-g,R),[x2,y2]=pt(a1-g,r),[x3,y3]=pt(a0+g,r);return `M${x0},${y0}A${R},${R} 0 0 1 ${x1},${y1}L${x2},${y2}A${r},${r} 0 0 0 ${x3},${y3}Z`};
+const K=['e','c','t'],start=-Math.PI/2-Math.PI/3;
+let svg='';
+K.forEach((k,i)=>{const a0=start+i*2*Math.PI/3,a1=a0+2*Math.PI/3,mid=(a0+a1)/2,[tx,ty]=pt(mid,190);
+svg+=`<g class="arc" data-k="${k}" tabindex="0" role="button" aria-label="${M[k].n}: ${M[k].k}"><path d="${seg(a0,a1)}" fill="${M[k].col}"/><text x="${tx}" y="${ty+10}" text-anchor="middle" fill="#0b1433" font-size="30" font-weight="800">${M[k].n}</text></g>`;
+const [ax,ay]=pt(a1,R);svg+=`<circle cx="${ax}" cy="${ay}" r="9" fill="#0b1433" stroke="#eef1fb" stroke-width="2"/>`;});
+svg+=`<circle cx="${cx}" cy="${cy}" r="106" fill="#111d45" stroke="#26346b"/>
+<text x="${cx}" y="${cy-38}" text-anchor="middle" fill="#a9b3d6" font-size="17" font-weight="600">Una sola lógica</text>
+<text x="${cx}" y="${cy-8}" text-anchor="middle" fill="#eef1fb" font-size="21" font-weight="700">IA 24/7</text>
+<text x="${cx}" y="${cy+20}" text-anchor="middle" fill="#eef1fb" font-size="21" font-weight="700">Metodología</text>
+<text x="${cx}" y="${cy+48}" text-anchor="middle" fill="#eef1fb" font-size="21" font-weight="700">Personas</text>
+<text x="${cx}" y="${cy+76}" text-anchor="middle" fill="#eef1fb" font-size="21" font-weight="700">Todo medido</text>`;
+$('#wheel').innerHTML=svg;
+
+const show=c=>!(c[3]==='x'&&(aud==='uni'||aud==='fun'));
+const dot=s=>`<i class="dot s-${s}"></i>`;
+function panel(){const m=M[sel];
+$('#panel').innerHTML=`<h3 style="color:${m.col}">${m.n} · ${m.k}</h3><p class="sub">${m.sub}</p><div class="tags">${m.comp.filter(show).map(c=>`<span class="tag">${dot(c[0])}${c[1]}</span>`).join('')}</div>`;}
+
+function cards(){const on=A.find(a=>a.id===aud).on;
+$('#cards').innerHTML=K.map(k=>{const m=M[k];return `<article class="card${on.includes(k)?'':' dim'}"><div class="top" style="background:${m.col}"><h3>${m.n}</h3><p>${m.k}</p></div><div class="body">
+<div><h4>Para quién</h4><p>${m.sub}</p></div>
+<button type="button" class="tog" id="tog-${k}" data-k="${k}" aria-expanded="${open.has(k)}">${open.has(k)?'Ocultar detalle':'Ver detalle'}</button>
+<div class="more" ${open.has(k)?'':'hidden'}>
+<div><h4>Quién lo contrata</h4><p>${m.buy}</p></div>
+<div><h4>Qué resuelve</h4><ul>${m.prob.map(p=>`<li>${p}</li>`).join('')}</ul></div>
+<div><h4>Componentes</h4><div class="comp">${m.comp.filter(show).map(c=>`<div>${dot(c[0])}<p>${c[1]}<small>${c[2]} · ${ST[c[0]]}</small></p></div>`).join('')}</div></div>
+</div></div></article>`}).join('');}
+const open=new Set();
+$('#cards').addEventListener('click',e=>{const b=e.target.closest('.tog');if(!b)return;const k=b.dataset.k;open.has(k)?open.delete(k):open.add(k);cards();document.getElementById('tog-'+k).focus()});
+
+function setAud(id){aud=id;const a=A.find(x=>x.id===id);
+document.querySelectorAll('#aud button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===id));
+$('#audmsg').textContent=a.m;
+document.querySelectorAll('#wheel .arc').forEach(g=>g.classList.toggle('dim',!a.on.includes(g.dataset.k)));
+if(!a.on.includes(sel))sel=a.on[0];panel();cards();
+try{localStorage.setItem('jbx-aud',id)}catch(e){}}
+
+$('#aud').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setAud(b.dataset.a)});
+const pick=g=>{sel=g.dataset.k;panel()};
+document.querySelectorAll('#wheel .arc').forEach(g=>{g.addEventListener('click',()=>pick(g));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g)}})});
+
+$('#frag').innerHTML=[
+['Herramientas sueltas','CV por un lado, LinkedIn por otro, entrevistas por otro, sin diagnóstico ni seguimiento.'],
+['Outplacement caro','Entre USD 2.000 y 5.000 por persona: solo llega a la alta dirección.'],
+['Software que administra la salida','Ordena el trámite, pero no acompaña a la persona ni prepara al líder.'],
+['Casi nada para quienes se quedan','Pocas herramientas para adaptarse y crecer en la era de la IA.'],
+['Formación sin evidencia','Instituciones que forman, pero no pueden mostrar con datos lo que logran sus egresados.']
+].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+$('#emp').innerHTML=[
+['Productividad y desarrollo','Profesionales que convierten ideas en resultados'],
+['Mapa de líderes naturales','Quién moviliza a otros sin autoridad formal'],
+['Gestión de iniciativas','Portafolio visible de proyectos y desafíos internos'],
+['Retención y movilidad interna','Rutas para crecer adentro antes de buscar afuera'],
+['Inventario de talento','Capacidades demostradas, base para sucesión'],
+['Redes de colaboración','Cómo fluye de verdad el conocimiento'],
+['Índice de fluidez intraemprendedora','Qué tan fácil avanzan las ideas internas'],
+['Radar de cuellos de botella','Dónde se traban: aprobaciones, recursos o áreas'],
+['Cultura intraemprendedora','Una organización más ágil y efectiva'],
+['Reconocimiento con evidencia','Contribuciones con impacto comprobable']
+].map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+
+$('#figs').innerHTML=[
+['Alcance','201.197','personas atendidas','En más de 30 instituciones'],
+['Volumen','620.050','CV procesados','Diagnosticados y mejorados con IA'],
+['Satisfacción','+64','NPS global','21.561 respuestas. Promedio Educación y EdTech: +38']
+].map(([g,b,s,n])=>`<div><b>${b}</b><em class="tg">${g}</em><span>${s}</span>${n?`<small>${n}</small>`:''}</div>`).join('');
+
+$('#jfigs').innerHTML=[
+['Activación','85 %','de las cuentas registradas están activas','295 cuentas activas de 347 registradas'],
+['Avance','7 de 10','avanzan a un segundo o tercer módulo',''],
+['Intensidad de uso','46','actividades por usuario, en promedio',''],
+['Diversidad','53','roles profesionales distintos',''],
+['Recurrencia','44 %','vuelve a jobbi tras probarlo',''],
+['Finalización','70 %','completa su ruta en jobbox Silver','Frente a 20–30 % de los cursos en línea tradicionales']
+].map(([g,b,s,n])=>`<div><b>${b}</b><em class="tg">${g}</em><span>${s}</span>${n?`<small>${n}</small>`:''}</div>`).join('');
+
+$('#awards').innerHTML=[
+['WorkerTech LAC','Ganadores · BID Lab'],
+['Start-Up Chile','Ganadores · CORFO, Gobierno de Chile'],
+['Startup Perú','Ganadores · ProInnóvate, Gobierno del Perú'],
+['BID ao Cubo','Ganadores · BID y Cubo Itaú, Brasil'],
+['Miami LAC Gateway','Ganadores · BID, Miami']
+].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+$('#diff').innerHTML=[
+['Todo el ciclo, una sola plataforma','Entrar, crecer y transitar con el mismo perfil de la persona.'],
+['Tech + Touch','IA disponible siempre, metodología propia y personas que acompañan.'],
+['Disponible no es usado','Detectamos quién se detuvo y actuamos a tiempo.'],
+['Todo medido','Indicadores frente a una línea base, no solo encuestas de satisfacción.'],
+['Termina frente a quien decide','Conexión con reclutadores y empleadores, no solo un portal.'],
+['Empleo o emprendimiento','Dos rutas con el mismo rigor.'],
+['Hecho para Latinoamérica','Conocimiento del mercado laboral local y agilidad para adaptarnos.'],
+['Costo disruptivo','Un acompañamiento comparable con el outplacement tradicional, a una fracción del costo.']
+].map(([b,p])=>`<div><i></i><div><b>${b}</b><p>${p}</p></div></div>`).join('');
+
+let start0='todos';try{start0=localStorage.getItem('jbx-aud')||'todos'}catch(e){}
+if(!A.some(a=>a.id===start0))start0='todos';
+setAud(start0);
+
+const secs=['ciclo','porque','logica','momentos','crecer','evidencia','diferencia','hablemos'];let pi=0;
+const go=i=>{pi=Math.max(0,Math.min(secs.length-1,i));document.getElementById(secs[pi]).scrollIntoView();$('#pn').textContent=`${pi+1} / ${secs.length}`};
+$('#pres').addEventListener('click',()=>{$('#pbar').classList.add('on');go(0)});
+$('#pp').addEventListener('click',()=>go(pi-1));$('#px').addEventListener('click',()=>go(pi+1));
+$('#pq').addEventListener('click',()=>$('#pbar').classList.remove('on'));
+document.addEventListener('keydown',e=>{if(!$('#pbar').classList.contains('on'))return;if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(pi+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(pi-1)}if(e.key==='Escape')$('#pbar').classList.remove('on')});
+}
+</script>
+</body>
+</html>
